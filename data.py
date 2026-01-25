@@ -48,4 +48,3 @@ with mp_hands.Hands(
                 break
             
     cv2.destroyAllWindows()
-            
